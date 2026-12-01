@@ -1,0 +1,6 @@
+{
+  "origem": "adamicast",
+  "cores": {"origem": "adamicast", "fundo": "#121310", "texto": "#ffffff", "destaque": "#e8a000", "apoio": "#ffd23f", "acento2": "#d1b383"},
+  "fontes": {"destaque": {"familia": "Outfit"}, "texto": {"familia": "Outfit"}},
+  "som": {"sfxIntensidade": 0.6}
+}

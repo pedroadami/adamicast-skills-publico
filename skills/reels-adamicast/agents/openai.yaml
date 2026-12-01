@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cortes visuais de podcast"
+  short_description: "Cortes verticais sem barrados, com base reutilizável"
+  default_prompt: "Use $reels-adamicast para editar este corte sem barrados desfocados, com pessoas empilhadas quando necessário e base reutilizável."

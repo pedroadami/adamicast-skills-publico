@@ -1,0 +1,16 @@
+assets/modelos/*.onnx
+**/assets/modelos/*.onnx
+node_modules/
+__pycache__/
+*.pyc
+.impeccable/
+# segredos (auditoria 06/11/2026)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.segredos/
+credentials*.json
+client_secret*.json
